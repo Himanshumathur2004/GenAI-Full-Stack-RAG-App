@@ -1,0 +1,4 @@
+Name: Rahul Sharma
+Experience: 2.5 years
+Built REST APIs using FastAPI and Python.
+Deployed services to production.
