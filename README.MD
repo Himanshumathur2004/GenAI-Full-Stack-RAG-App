@@ -31,6 +31,9 @@ This project is ideal for **document analysis, resume parsing, and knowledge-gro
 - **Resume Analysis**  
   Specialized logic for resume parsing and interview question generation based on previous sessions.
 
+![Authentication](https://github.com/Himanshumathur2004/GenAI-Full-Stack-RAG-App/blob/main/Screenshot%202026-01-26%20230655.jpg)
+
+![History and context](https://github.com/Himanshumathur2004/GenAI-Full-Stack-RAG-App/blob/main/Screenshot%202026-01-26%20230537.jpg)
 ---
 
 ## Tech Stack
@@ -60,3 +63,4 @@ Ensure the following are installed before setup:
    Pull the required model:
    ```bash
    ollama pull deepseek-r1:1.5b
+
